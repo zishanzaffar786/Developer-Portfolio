@@ -3,10 +3,12 @@
 Welcome to my developer portfolio!
 
 ## About Me
+
 B.Tech CSE student at K.R. Mangalam University.
 Interested in Python, Web Development and Software Engineering.
 
 ## Skills
+
 - Python
 - HTML
 - CSS
@@ -16,18 +18,24 @@ Interested in Python, Web Development and Software Engineering.
 ## Portfolio Screenshots
 
 ### Homepage
-![Homepage](Screenshots/homepage.png)
+![Portfolio Homepage](Screenshots/homepage.png)
 
 ### Projects
-![Projects](Screenshots/projects.png)
+![Portfolio Projects](Screenshots/projects.png)
+
+### Backup Script Demo
+![Backup Demo](Screenshots/backup_demo.png)
+
+### GitHub Profile
+![GitHub Profile](Screenshots/github_profile.png)
+
+### LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
 
 ## Live Website
+
 [Visit My Portfolio](https://zishanzaffar786.github.io/Developer-Portfolio/)
 
-## Contact
-- GitHub: https://github.com/zishanzaffar786
-- LinkedIn: https://www.linkedin.com/in/zishan-zaffar-99b423426/
-- Email: zishanzamerz786@gmail.com
 ## Repository Structure
 
 | Section | Description |
