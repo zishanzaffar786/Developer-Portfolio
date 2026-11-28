@@ -17,7 +17,7 @@ echo ""
 echo "CPU INFORMATION"
 echo "----------------------------------"
 lscpu | grep -E 'Model name|CPU\(s\):' | head -2
-
+ 
 echo ""
 echo "MEMORY INFORMATION"
 echo "----------------------------------"
