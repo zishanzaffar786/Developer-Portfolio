@@ -28,3 +28,16 @@ Interested in Python, Web Development and Software Engineering.
 - GitHub: https://github.com/zishanzaffar786
 - LinkedIn: https://www.linkedin.com/in/zishan-zaffar-99b423426/
 - Email: zishanzamerz786@gmail.com
+## Repository Structure
+
+| Section | Description |
+|---|---|
+| [Q1 - Linux](Linux/) | System profile and Linux commands |
+| [Q2 - ShellScripts](ShellScripts/) | Bash automation scripts |
+| [Q3 - API](API/) | API responses and documentation |
+| [Q4 - Portfolio](Portfolio/) | Resume and learning roadmap |
+
+## Profiles
+
+- [GitHub](https://github.com/zishanzaffar786)
+- [LinkedIn](https://www.linkedin.com/in/zishan-zaffar-99b423426/)
