@@ -1,0 +1,63 @@
+
+========================================
+LINUX COMMANDS AND THEIR OUTPUTS
+Ubuntu 24.04.5 LTS
+========================================
+
+1. COMMAND: uname -a
+
+OUTPUT:
+Linux ubuntu 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+
+2. COMMAND: ls -la ~
+
+OUTPUT:
+total 32
+drwx------  4 root root 4096 Nov  5 11:14 .
+drwxr-xr-x 22 root root 4096 Nov  5 11:14 ..
+-rw-r--r--  1 root root 3234 Nov  5 11:14 .bashrc
+-rw-r--r--  1 root root  161 Apr 22  2024 .profile
+drwx------  2 root root 4096 Nov  5 11:13 .ssh
+drwx------  7 root root 4096 Nov 28 10:07 .theia
+-rw-r--r--  1 root root  109 Nov  5 11:14 .vimrc
+-rw-r--r--  1 root root  165 Nov  5 11:14 .wget-hsts
+lrwxrwxrwx  1 root root    1 Nov  5 11:14 filesystem -> /
+
+
+3. COMMAND: ps aux | head -10
+
+OUTPUT:
+USER PID %CPU %MEM VSZ RSS TTY STAT START TIME COMMAND
+root 1 0.1 0.6 21968 13276 ? Ss 09:52 0:01 /sbin/init
+root 2 0.0 0.0 0 0 ? S 09:52 0:00 [kthreadd]
+root 3 0.0 0.0 0 0 ? I 09:52 0:00 [pool_workqueue_release]
+root 4 0.0 0.0 0 0 ? I< 09:52 0:00 [kworker/R-rcu_g]
+root 5 0.0 0.0 0 0 ? I< 09:52 0:00 [kworker/R-rcu_p]
+root 6 0.0 0.0 0 0 ? I< 09:52 0:00 [kworker/R-slub_]
+root 7 0.0 0.0 0 0 ? I< 09:52 0:00 [kworker/R-netns]
+root 10 0.0 0.0 0 0 ? I< 09:52 0:00 [kworker/0:0H-events_highpri]
+root 12 0.0 0.0 0 0 ? I< 09:52 0:00 [kworker/R-mm_pe]
+
+
+4. COMMAND: df -h
+
+OUTPUT:
+Filesystem Size Used Avail Use% Mounted on
+tmpfs 191M 992K 190M 1% /run
+/dev/vda1 19G 5.5G 13G 30% /
+tmpfs 952M 84K 952M 1% /dev/shm
+tmpfs 5.0M 0 5.0M 0% /run/lock
+/dev/vda16 881M 117M 703M 15% /boot
+/dev/vda15 105M 6.2M 99M 6% /boot/efi
+
+
+5. COMMAND: free -h
+
+OUTPUT:
+Mem total: 1.9Gi
+Used: 446Mi
+Free: 1.0Gi
+Available: 1.4Gi
+Swap: 1.0Gi
+========================================
